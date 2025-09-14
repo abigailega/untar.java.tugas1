@@ -22,7 +22,7 @@ public class InventoryApp extends JFrame {
         tableModel = new ProductTableModel(products);
         table = new JTable(tableModel);
 
-        // Panel input dengan GridBagLayout
+        // Panel input
         JPanel panelInput = new JPanel(new GridBagLayout());
         GridBagConstraints gbc = new GridBagConstraints();
         gbc.insets = new Insets(5, 5, 5, 5);
@@ -68,7 +68,7 @@ public class InventoryApp extends JFrame {
         gbc.gridx = 1;
         panelInput.add(txtPrice, gbc);
 
-        // Tombol Tambah (baris 4, spanning 2 kolom)
+        // Tombol Tambah
         gbc.gridx = 0;
         gbc.gridy = 4;
         gbc.gridwidth = 2;
